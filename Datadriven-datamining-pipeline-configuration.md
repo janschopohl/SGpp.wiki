@@ -208,6 +208,8 @@ the dim attribute listed here.
 <tr><td>maxDegree</td><td>Integer</td><td>[1, inf)</td><td>The maximal degree of polynomials used if the grid uses polynomial basis functions</td><td>gridType uses polynomial ansatz functions</td><td>1</td></tr>
 <tr><td>boundaryLevel</td><td>Integer</td><td>[0, inf)</td><td>The level of the boundary grid. <b>This parameter is currently recommended to be left empty.</b></td><td>gridType is a boundary grid</td><td>0</td></tr>
 <tr><td>fileName</td><td>String</td><td></td><td>The file name used if the grid is to be serialized to a file</td><td></td><td>""</td></tr>
+<tr><td>levelVector</td><td>Int List</td><td></td><td></td><td></td><td>[]</td></tr>
+</table>
 </table>
 
 The adaptivity configuration allows to specify parameters related to adaptive grid refinement
