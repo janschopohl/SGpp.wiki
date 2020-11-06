@@ -487,11 +487,16 @@ Default values for the fitter configuration are much broader and often
 of limited usability. Many of the values should be manually set and adapted
 to the task that the fitter has to solve.
 
-Currently there are three types of fitter
+There are multiple types of fitters
 <ul>
 <li>LeastSquares</li>
 <li>DensityEstimation</li>
 <li>Classification (subtype of DensityEstimation)</li>
+<li>DensityRatioEstimation</li>
+<li>RelativeDensityRatioEstimation</li>
+<li>DensityDifferenceEstimation</li>
+<li>DensityDerivativeEstimation</li>
+<li>DensityDerivativeRatioEstimation</li>
 </ul>
 The attribute type in the fitter configuration may be used to select one of
 these three fitter types and then use a UniversalMinerFactory
