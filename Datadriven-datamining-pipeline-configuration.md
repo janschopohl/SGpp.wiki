@@ -112,6 +112,7 @@ read-in.
 <tr><td>testReadinColumns</td><td>Integer List</td><td>Subset of column indices</td><td>Only columns with index in this list are read in. An empty list means all columns are read in</td><td></td><td>[ ]</td></tr>
 </table>
 
+**Test Dataset:** The test dataset is currently not used in most of the datamining pipeline.
 
 The dataTransformation is an attribute to transform the data <b>after</b> it is read in. Currently only rosenblatt transformation is
 implemented but this could be used for normalization, outlier-removal, etc. in the future.
