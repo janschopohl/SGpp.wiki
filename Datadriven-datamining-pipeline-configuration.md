@@ -219,14 +219,13 @@ and coarsening.
 <table>
 <tr><th>Attribute Name</th><th>Attribute Type</th><th>Valid value range</th><th>Comment</th><th>Depends on</th><th>Default Value</th></tr>
 <tr><td>numRefinements</td><td>Integer</td><td>[0, inf)</td><td>The number of refinements</td><td></td><td>0</td></tr>
-| thresholdType | String | "relative", "absolute" | Whether the thresholds for coarsening and refinement are relative or absolute values. Only used in the classification coarsening functor. | coarseningFunctorType="classification" | "absolute" |
-|refinementThreshold | Float | [0.0, inf) | Threshold for refinement. Only grid points with scores above this threshold are considered for refinement. | | 0.0 |
-|coarseningThreshold | Float | [0.0, inf) | Threshold for coarsening. Only grid points with scores below this threshold are considered for refinement. |thresholdType | 0.0 |
-| numRefinementPoints | Integer | [0, inf) | The maximal number of points to refine during one refinement. Only has an effect for classification. | coarseningFunctorType="classification" | 5|
-| numCoarseningPoints | Integer | [0, inf) | The maximal number of points to coarsen during one coarsening. Only has an effect for classification. | coarseningFunctorType="classification" | 5|
-| coarsenInitialPoints | Boolean | true, false | Whether to coarsen points that are part of the initial decomposition. Setting this to true can cause problems with some decomposition types. | | false|
-| coarseningFunctorType | String | "surplus", "surplusVolume", "classification" | The functor type used for coarsening. For classification settings, "classification" is the best choice. | | surplus|
-
+<tr><td> thresholdType </td><td> String </td><td> "relative", "absolute" </td><td> Whether the thresholds for coarsening and refinement are relative or absolute values. Only used in the classification coarsening functor. </td><td> coarseningFunctorType="classification" </td><td> "absolute" </td></tr>
+<tr><td> refinementThreshold </td><td> Float </td><td> [0.0, inf) </td><td> Threshold for refinement. Only grid points with scores above this threshold are considered for refinement. </td><td> </td><td> 0.0 </td></tr>
+<tr><td> coarseningThreshold </td><td> Float </td><td> [0.0, inf) </td><td> Threshold for coarsening. Only grid points with scores below this threshold are considered for refinement. </td><td> thresholdType </td><td> 0.0 </td></tr>
+<tr><td> numRefinementPoints </td><td> Integer </td><td> [0, inf) </td><td> The maximal number of points to refine during one refinement. Only has an effect for classification. </td><td> coarseningFunctorType="classification" </td><td> 5 </td></tr>
+<tr><td> numCoarseningPoints </td><td> Integer </td><td> [0, inf) </td><td> The maximal number of points to coarsen during one coarsening. Only has an effect for classification. </td><td> coarseningFunctorType="classification" </td><td> 5 </td></tr>
+<tr><td> coarsenInitialPoints </td><td> Boolean </td><td> true, false </td><td> Whether to coarsen points that are part of the initial decomposition. Setting this to true can cause problems with some decomposition types. </td><td> </td><td> false </td></tr>
+<tr><td> coarseningFunctorType </td><td> String </td><td> "surplus", "surplusVolume", "classification" </td><td> The functor type used for coarsening. For classification settings, "classification" is the best choice. </td><td> </td><td> surplus </td></tr>
 <tr><td>maxLevelType</td><td>Boolean</td><td>true, false</td><td>The refinement type. Currently unused</td><td></td><td>false</td></tr>
 <tr><td>percent</td><td>Float</td><td>[0.0, 1.0]</td><td>The maximal fraction ("percent") of points to be refined</td><td></td><td>1.0</td></tr>
 <tr><td>refinementIndicator</td><td>String</td><td>"surplus", "surplusVolume", "zeroCrossing", "dataBased", "gridPointBased", "multipleClass", "classification"</td><td>The functor type use for refinement. For classification settings, "classification" is the best choice.</td><td></td><td>"surplus"</td></tr>
