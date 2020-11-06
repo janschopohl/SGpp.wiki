@@ -139,13 +139,19 @@ It is possible to specify multiple datasets. This is needed for some models of t
 ]
 ```
 
+### dataTransformation
+
 The dataTransformation is an attribute to transform the data <b>after</b> it is read in. Currently only rosenblatt transformation is
 implemented but this could be used for normalization, outlier-removal, etc. in the future.
 
-### dataTransformation
 <table>
 <tr><th>Attribute Name</th><th>Attribute Type</th><th>Valid value range</th><th>Comment</th><th>Depends on</th><th>Default Value</th></tr>
 <tr><td>type</td><td>String</td><td>"rosenblatt", "none"</td><td>The type of data transformation. Currently only rosenblatt transformation is available</td><td></td><td>"none"</td></tr>
+<tr><td>numSamples</td><td>String</td><td>[0, inf]</td><td></td><td>type = rosenblatt</td><td>1000</td></tr>
+<tr><td>gridLevel</td><td>String</td><td>[0, inf]</td><td></td><td>type = rosenblatt</td><td>2</td></tr>
+<tr><td>solverMaxIterations</td><td>String</td><td>[0, inf]</td><td></td><td>type = rosenblatt</td><td>1000</td></tr>
+<tr><td>solverEps</td><td>String</td><td>[0, inf]</td><td></td><td>type = rosenblatt</td><td>1e-10</td></tr>
+<tr><td>solverThreshold</td><td>String</td><td>[0, inf]</td><td></td><td>type = rosenblatt</td><td>1e-10</td></tr>
 </table>
 
 # Scorer Configuration
