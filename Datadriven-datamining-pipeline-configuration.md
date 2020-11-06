@@ -114,6 +114,31 @@ read-in.
 
 **Test Dataset:** The test dataset is currently not used in most of the datamining pipeline.
 
+### Multiple datasets
+
+It is possible to specify multiple datasets. This is needed for some models of the pipeline, for example density difference estimation. The datasets simply be specified in a list, each with its own settings:
+
+```
+"dataSource": [ {
+        "filePath": "../datasets/example1.arff",
+        "hasTargets": false,
+        "validationPortion" : 0.2,
+        "readinCutoff": 10000,
+        "readinColumns": [2, 4],
+        "epochs": 2,
+        "batchSize": 1000
+    }, {
+        "filePath": "../datasets/example2.arff",
+        "hasTargets": false,
+        "validationPortion": 0.2,
+        "readinCutoff": 10000,
+        "readinColumns": [2, 3],
+        "epochs": 2,
+        "batchSize": 1000
+    }
+]
+```
+
 The dataTransformation is an attribute to transform the data <b>after</b> it is read in. Currently only rosenblatt transformation is
 implemented but this could be used for normalization, outlier-removal, etc. in the future.
 
