@@ -179,7 +179,7 @@ refinement and coarsening behavior (adaptivityConfig) and much more may be confi
 ### fitter
 <table>
 <tr><th>Attribute Name</th><th>Attribute Type</th><th>Valid value range</th><th>Comment</th><th>Depends on</th><th>Default Value</th></tr>
-<tr><td>type</td><td>String</td><td>"regressionLeastSquares", "densityEstimation", "classification"</td><td></td><td></td><td><b>Mandatory to specify</b></td></tr>
+<tr><td>type</td><td>String</td><td>"regressionLeastSquares", "densityEstimation", "densityRatioEstimation", "relativeDensityRatioEstimation", "densityDifferenceEstimation", "densityDerivativeEstimation", "densityDerivativeRatioEstimation", "classification", </td><td></td><td></td><td><b>Mandatory to specify</b></td></tr>
 <tr><td>gridConfig</td><td>Dictionary</td><td>see table below</td><td></td><td></td><td></td></tr>
 <tr><td>adaptivityConfig</td><td>Dictionary</td><td>see table below</td><td></td><td></td><td></td></tr>
 <tr><td>crossValidation</td><td>Dictionary</td><td>see table below</td><td></td><td></td><td></td></tr>
