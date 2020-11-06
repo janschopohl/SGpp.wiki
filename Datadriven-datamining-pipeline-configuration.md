@@ -305,6 +305,7 @@ refinement. solverFinalConfig is used for anything else.
 <tr><td>eps</td><td>Float</td><td>(0, inf)</td><td></td><td></td><td>1e-12</td></tr>
 <tr><td>maxIterations</td><td>Integer</td><td>[0, inf)</td><td>The upper boundary for solver iterations</td><td></td><td>100</td></tr>
 <tr><td>threshold</td><td>Float</td><td>[0, inf)</td><td>An additional abort criterion for the solver</td><td></td><td>1e-12</td></tr>
+<tr><td>verbose</td><td>Bool</td><td>True, False</td><td></td><td></td><td>false</td></tr>
 </table>
 
 ### solverFinalConfig
