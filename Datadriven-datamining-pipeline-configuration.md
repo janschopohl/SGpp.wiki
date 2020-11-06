@@ -273,6 +273,13 @@ is a sub-type of densityEstimation.
 <tr><td>iCholSweepsRefine</td><td>Integer</td><td>[0, inf)</td><td></td><td>matrixDecompositionType="denseichol"</td><td>4</td></tr>
 <tr><td>iCholSweepsUpdateLambda</td><td>Integer</td><td>[0, inf)</td><td></td><td>matrixDecompositionType="denseichol"</td><td>2</td></tr>
 <tr><td>iCholSweepsSolver</td><td>Integer</td><td>[0, inf)</td><td></td><td>matrixDecompositionType="denseichol"</td><td>2</td></tr>
+<tr><td>derivDim</td><td>Integer</td><td>[0, inf)</td><td> Partial derivative direction for derivative-based density estimation
+</td><td>derivative-based density estimation types</td><td>0</td></tr>
+<tr><td>omega</td><td>Float</td><td>[0, 0]</td><td> Relative factor for relative density ratio estimation; value between 0 and 1:
+omega = 0 means actual density ratio
+omega = 1 means fully damped density (uniform distribution)
+</td><td>density ratio estimation</td><td>0</td></tr>
+</table>
 </table>
 
 The database configuration includes a single attribute "filePath" that may be
